@@ -1,0 +1,34 @@
+[04-Nov-2024 14:04:15 UTC] PHP Warning:  require(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 14:04:15 UTC] PHP Warning:  require(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 14:04:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/database/db.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/quiz/quiz.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 14:04:42 UTC] PHP Warning:  require(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 14:04:42 UTC] PHP Warning:  require(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 14:04:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/database/db.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/quiz/quiz.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/quiz/quiz.php on line 19
+[04-Nov-2024 15:13:57 UTC] PHP Warning:  include(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/add_question.php on line 9
+[04-Nov-2024 15:13:57 UTC] PHP Warning:  include(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/add_question.php on line 9
+[04-Nov-2024 15:13:57 UTC] PHP Warning:  include(): Failed opening 'db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/quiz/add_question.php on line 9
+[04-Nov-2024 15:13:57 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/quiz/add_question.php on line 26
+[04-Nov-2024 15:13:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/quiz/add_question.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/quiz/add_question.php on line 26
+[09-Nov-2024 18:28:36 UTC] PHP Warning:  require(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 2
+[09-Nov-2024 18:28:36 UTC] PHP Warning:  require(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 2
+[09-Nov-2024 18:28:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 2
+[09-Nov-2024 21:33:16 UTC] PHP Warning:  include(db_connection.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 3
+[09-Nov-2024 21:33:16 UTC] PHP Warning:  include(db_connection.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 3
+[09-Nov-2024 21:33:16 UTC] PHP Warning:  include(): Failed opening 'db_connection.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 3
+[09-Nov-2024 21:33:16 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 25
+[09-Nov-2024 21:33:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/quiz/edit_question.php on line 25

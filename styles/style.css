@@ -1,0 +1,621 @@
+@import url("https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap");
+
+html,
+body {
+  min-height: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Afacad Flux", sans-serif;
+  background-color: rgb(0, 0, 0);
+  overflow-x: hidden;
+}
+
+header {
+  width: 100%;
+}
+
+main {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+section {
+  margin: 0;
+  width: 70%;
+}
+
+/*scrolled-container for nav style*/
+.scrolled-container {
+  height: auto;
+  overflow-y: scroll;
+  z-index: 0;
+}
+
+/* navbar */
+.main-nav-bar {
+  position: fixed; /* sticked navbar at the top */
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 5vh;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.81);
+  padding: 30px 0;
+  transition: background-color 0.3s ease; /* transition effect */
+}
+
+.nav-list {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  align-items: center;
+}
+
+.nav-list-item {
+  list-style-type: none;
+  cursor: pointer;
+  width: 30%;
+}
+
+.nav-list-item a {
+  text-decoration: none;
+  color: #fff;
+}
+
+#company-logo {
+  width: 80px;
+  cursor: pointer;
+  margin-left: 10px; /* Adjusted for mobile */
+}
+
+/* hero section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+}
+
+.hero-video {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 50px;
+  height: inherit;
+  max-width: 80%;
+  overflow: hidden;
+}
+
+.hero-content h1 {
+  font-size: 2rem; /* Reduced for mobile */
+}
+
+#start-btn {
+  width: 150px; /* https://codepen.io/forfrontend/pen/LYXXvqv */
+  padding: 10px;
+  background-color: #00ff99;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 8px 35px;
+  border-radius: 48px 0px;
+  border: 0px solid #6c8003;
+}
+
+/* animated button */
+@keyframes blink {
+  0%,
+  100% {
+    background-color: #20ce5299; /* https://codepen.io/forfrontend/pen/LYXXvqv */
+  }
+  50% {
+    background-color: #1a2b24;
+  }
+}
+
+#start-btn {
+  background-color: #8eddbe;
+  color: white;
+  animation: blink 1s linear infinite;
+}
+
+#start-btn:hover {
+  background-color: #ffffff6b;
+}
+
+/* categories */
+.categories {
+  z-index: 1;
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+
+.categories-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #000000;
+}
+
+.category-card img {
+  width: 200px;
+}
+
+/* forms style */
+.enrollment-form-section {
+  background-color: #000000;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.enrollment-form {
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 16px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.form-btn {
+  background-color: #70d9d94f;
+  color: #fbfbfb;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 10px 0;
+  text-decoration: none;
+}
+
+/* carousel */
+.carousel-container {
+  position: relative;
+  max-width: 600px;
+  height: 400px;
+  margin: 20px auto;
+}
+
+.carousel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+  display: none;
+  width: 100%;
+  transition: opacity 0.5s ease-in-out;
+  border-radius: 20px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-item.active {
+  display: block;
+}
+
+.prev-btn,
+.next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.prev-btn {
+  left: 0;
+}
+
+.next-btn {
+  right: 0;
+}
+
+.prev-btn:hover,
+.next-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* lesson page style */
+.course-wrapper {
+  padding-top: 200px;
+}
+
+.course-content {
+  margin-left: 22%;
+  margin-top: 5%;
+  padding: 20px;
+  width: 75%;
+}
+
+.sidebar {
+  width: 15%;
+  padding: 100px 40px;
+  position: fixed;
+  height: 100%;
+  color: white;
+}
+
+.sidebar h2,
+.sidebar h3 {
+  margin-bottom: 10px;
+}
+
+.lesson-nav {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.lesson-nav li {
+  margin-bottom: 10px;
+}
+
+.lesson-nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.lesson-nav a:hover {
+  text-decoration: underline;
+}
+
+.lesson-item {
+  margin-bottom: 40px;
+}
+
+/* footer (about section) */
+.about {
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  color: white;
+}
+
+.about .about-list {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.about .about-list li {
+  list-style-type: none;
+}
+
+.subscribe-btn {
+  padding: 10px;
+  background: none;
+  border: 1px solid white;
+  color: white;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  width: 100%;
+  padding: 40px 0;
+  bottom: 0;
+}
+
+/* ADMIN page style */
+.admin-nav-bar .nav-list > *:not(:first-child) {
+  display: none;
+}
+
+.admin-management-wrapper {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: row;
+  top: 10vh;
+  border-radius: 10px;
+  font-size: 0.8em;
+  height: 100vh;
+}
+
+/*.admin-hero {*/
+/*  position: absolute;*/
+/*  width: 100%;*/
+/*  height: 100vh;*/
+/*  z-index: 0;*/
+/*} OPTIONAL BACKGROUND VIDEO*/
+
+/* admin forms stylings */
+.add-lesson,
+.add-question,
+.manage-questions {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.scrolled-container {
+  height: 100vh;
+}
+
+#correctAnswer,
+#editCorrectAnswer,
+#questionSelect,
+#lessonSelect,
+#description,
+#editDescription {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff99;
+}
+
+/* quiz styling */
+.quiz-header {
+  width: 100%;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.quiz-title {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.quiz-main {
+  padding: 50px;
+  top: 5%;
+}
+
+.quiz-section {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.quiz-instructions {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.quiz-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.quiz-question {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.answer-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.answer-options li {
+  margin-bottom: 8px;
+}
+
+/* styled selected elements */
+.option-label {
+  display: block;
+  padding: 10px 15px;
+  width: 50vw;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.option-label:hover {
+  background-color: #4b8431;
+  transform: scale(1.02);
+}
+
+.option-label input {
+  display: none;
+}
+
+.option-label.selected {
+  background-color: #1a2b24;
+  border-color: #c3e6cb;
+  font-weight: bold;
+  transform: scale(1.03);
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #4caf50;
+  color: white;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #45a049;
+}
+
+/* feedback after submitting quiz */
+.result {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #9cee74;
+}
+
+.correct {
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+  font-weight: bold;
+  color: #155724;
+}
+
+.wrong {
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+  font-weight: bold;
+  color: #721c24;
+}
+
+.option-label {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.option-label:hover {
+  transform: scale(1.02);
+}
+
+.selected {
+  font-weight: bold; /* highlight the selected option */
+}
+
+/* media queries for mobile screens */
+@media (max-width: 768px) {
+  html,
+  body {
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  /* responsive navbar */
+  #company-logo {
+    width: 10vw;
+  }
+
+  /* responsive admin */
+  .admin-management-wrapper {
+    flex-direction: column;
+    padding: 80px 0;
+  }
+
+  .admin-nav-bar .nav-list > *:not(:first-child) {
+    display: flex;
+  }
+
+  /* reponsive index page */
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  #start-btn {
+    padding: 20px;
+    text-decoration: none;
+  }
+
+  .categories-container {
+    flex-direction: column;
+  }
+
+  .category-card img {
+    width: 100%;
+  }
+
+  .carousel-container {
+    width: 90%;
+  }
+
+  .prev-btn,
+  .next-btn {
+    display: none;
+  }
+
+  /* responsive lessons */
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    background-color: #00ff9940;
+  }
+
+  .course-content {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    top: 20vh;
+  }
+
+  /* footer */
+  .about-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-list ul {
+    padding-bottom: 50px;
+  }
+}

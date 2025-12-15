@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- script files -->
+  <script src="./scripts/modules/common/carousel.js" defer></script>
+  <script src="./scripts/modules/common/navBar.js" defer></script>
+  <!-- CSS -->
+  <link rel="stylesheet" href="./styles/style.css" />
+  <title>MERN Course</title>
+</head>
+
+<body>
+  <header class="header">
+    <nav class="main-nav-bar">
+      <ul class="nav-list">
+        <li class="nav-list-item">
+          <a href="./">
+            <!-- Icon created by the STU148444 using Canva, 2024.Used under Canvas licensing terms. -->
+            <img id="company-logo" src="./assets/company-icon.png" alt="Company Logo" />
+          </a>
+        </li>
+        <li class="nav-list-item"><a href="#categories">Categories</a></li>
+        <li class="nav-list-item"><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <!-- Video created by the Bornx Design using Canva, 2024.Used under Canvas licensing terms. -->
+      <video autoplay muted loop class="hero-video">
+        <source src="./assets/hero-video.mp4" type="video/mp4" />
+      <!--  Your browser does not support the video tag.-->
+      </video>
+      <div class="hero-content">
+        <h1>Learn the MERN stack</h1>
+        <a href="./views/lessons/lessons.php" id="start-btn" class="button">Start Learning</a>
+      </div>
+    </section>
+    <!-- form section -->
+    <section id="enrollment-form-section" class="scrolled-container enrollment-form-section">
+      <h1>Enroll Now</h1>
+      <form action="submit" class="enrollment-form">
+        <label for="name">Name <input type="text" id="name" /></label>
+        <span class="requirement" id="reqName"></span>
+        <label for="email">Email <input type="email" id="email" /></label>
+        <span class="requirement" id="reqEmail"></span>
+        <label for="phone">Phone <input type="number" id="phone" /></label>
+        <span class="requirement" id="reqPhone"></span>
+        <label for="address">Address <input type="text" id="address" /></label>
+        <button class="form-btn">Enroll</button>
+      </form>
+    </section>
+    <!-- categories section -->
+    <section id="categories" class="categories">
+      <div class="categories-container">
+        <div class="category-card">
+          <img src="./assets/mongodb-icon.svg" alt="mongodb-icon" />
+        </div>
+        <div class="category-card">
+          <img src="./assets/express-js.png" alt="express-icon" />
+        </div>
+        <div class="category-card">
+          <img src="./assets/react-icon.png" alt="react-icon" />
+        </div>
+        <div class="category-card">
+          <img src="./assets/nodejs-logo.svg" alt="node-icon" />
+        </div>
+      </div>
+    </section>
+    <!-- carousel section -->
+    <section id="goodies" class="carousel-section">
+      <div class="carousel-container">
+        <div class="carousel">
+          <!--Image created by Carlos Castilla from Pexels using Canva, 2024. Used under Canva's licensing terms.-->
+          <img src="./assets/goodies1.jpg" alt="Goodie 1" class="carousel-item active" />
+          <!--Image created by Mati Mango from Pexels using Canva, 2024. Used under Canva's licensing terms.-->
+          <img src="./assets/goodies2.jpg" alt="Goodie 2" class="carousel-item" />
+          <!--Image created by freestocks.org from Pexels using Canva, 2024. Used under Canva's licensing terms.-->
+          <img src="./assets/goodies3.jpg" alt="Goodie 3" class="carousel-item" />
+        </div>
+        <button class="prev-btn" onclick="moveCarousel(-1)">&#10094;</button>
+        <button class="next-btn" onclick="moveCarousel(1)">&#10095;</button>
+      </div>
+    </section>
+  </main>
+  <!-- footer -->
+  <footer id="about" class="about">
+    <ul class="about-list">
+      <ul>
+        <li><strong>Our Focus</strong></li>
+        <li>Innovation and growth.</li>
+        <li>Tailored strategies for success.</li>
+      </ul>
+      <ul>
+        <li><strong>Our Team</strong></li>
+        <li>Experienced in digital solutions.</li>
+        <li>Passionate professionals.</li>
+      </ul>
+      <ul>
+        <li><strong>Our Values</strong></li>
+        <li>Experienced in digital solutions.</li>
+        <li>Passionate professionals.</li>
+      </ul>
+      <ul>
+        <li><strong>Subscribe to Newsletter</strong></li>
+        <input type="email" />
+        <button class="subscribe-btn">Subscribe</button>
+      </ul>
+    </ul>
+  </footer>
+</body>
+
+</html>

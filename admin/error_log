@@ -1,0 +1,574 @@
+[04-Nov-2024 13:32:59 UTC] PHP Warning:  include(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 13:32:59 UTC] PHP Warning:  include(db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 13:32:59 UTC] PHP Warning:  include(): Failed opening 'db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 13:32:59 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 22
+[04-Nov-2024 13:32:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/admin/admin.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 22
+[04-Nov-2024 14:06:01 UTC] PHP Warning:  include(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 14:06:01 UTC] PHP Warning:  include(/database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 14:06:01 UTC] PHP Warning:  include(): Failed opening '/database/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 18
+[04-Nov-2024 14:06:01 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 22
+[04-Nov-2024 14:06:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/admin/admin.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 22
+[04-Nov-2024 14:06:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:07:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:08:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:08:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:08:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:12:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:14:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:14:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:14:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:15:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:16:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:16:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:17:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:17:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:19:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:28:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:29:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:35:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:36:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:37:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:37:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:38:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:39:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:41:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:42:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:43:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:43:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:44:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:206
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 206
+[04-Nov-2024 14:46:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:206
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 206
+[04-Nov-2024 14:48:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:206
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 206
+[04-Nov-2024 14:48:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:206
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 206
+[04-Nov-2024 14:50:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:51:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:52:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:54:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 14:57:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:11:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:11:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:11:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:12:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:13:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:13:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:13:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:15:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:19:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:20:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:20:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:20:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:20:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:21:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:22:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:22:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:26:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:26:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:26:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:27:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:28:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:29:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 15:29:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[04-Nov-2024 17:19:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 16:33:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:40:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:41:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:41:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:41:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:43:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:43:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:52:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 18:57:18 UTC] PHP Parse error:  Unmatched '}' in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 40
+[05-Nov-2024 18:57:39 UTC] PHP Parse error:  Unmatched '}' in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 40
+[05-Nov-2024 18:58:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:58:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:58:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:59:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:59:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:59:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 18:59:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:00:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:00:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:01:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:06:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:06:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:06:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:10:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:10:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:11:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:11:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:13:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:13:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:16:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:16:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:205
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 205
+[05-Nov-2024 19:18:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:19:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:21:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:21:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:33:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:33:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:33:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:33:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:34:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:40:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:40:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:52:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:56:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:56:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 19:57:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 20:00:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 20:10:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 20:10:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:207
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 207
+[05-Nov-2024 20:11:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:198
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 198
+[05-Nov-2024 20:11:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:198
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 198
+[05-Nov-2024 20:11:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:208
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 208
+[05-Nov-2024 20:12:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:199
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 199
+[05-Nov-2024 20:12:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:199
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 199
+[05-Nov-2024 20:14:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 215
+[05-Nov-2024 20:14:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 215
+[05-Nov-2024 20:14:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 215
+[05-Nov-2024 20:15:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:208
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 208
+[05-Nov-2024 20:15:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:208
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 208
+[05-Nov-2024 20:19:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDO::close() in /home/cyp6wba/public_html/COM6011/admin/admin.php:208
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 208
+[10-Nov-2024 20:57:29 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:29 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:29 UTC] PHP Warning:  include(): Failed opening './database/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:29 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
+[10-Nov-2024 20:57:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/admin/admin.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(): Failed opening './database/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
+[10-Nov-2024 20:57:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/admin/admin.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(./database/db.php): Failed to open stream: No such file or directory in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  include(): Failed opening './database/db.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 20
+[10-Nov-2024 20:57:30 UTC] PHP Warning:  Undefined variable $conn in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
+[10-Nov-2024 20:57:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/cyp6wba/public_html/COM6011/admin/admin.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/cyp6wba/public_html/COM6011/admin/admin.php on line 24
